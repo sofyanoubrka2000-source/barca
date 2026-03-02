@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sofyane | Barca Legends</title>
+    <style>
+        :root { --gold: #edbb00; --fcb-blue: #004d98; --fcb-red: #a50044; }
+        body { margin: 0; background: #050505; color: white; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+
+        /* الإنترو */
+        #intro {
+            position: fixed; width: 100%; height: 100%; background: #000;
+            display: flex; flex-direction: column; justify-content: center; align-items: center; z-index: 1000; transition: 1s;
+        }
+        .enter-btn { background: linear-gradient(45deg, var(--fcb-blue), var(--fcb-red)); color: white; border: 1px solid var(--gold); padding: 15px 50px; border-radius: 50px; cursor: pointer; font-size: 18px; font-weight: bold; box-shadow: 0 0 20px rgba(237, 187, 0, 0.3); }
+
+        /* التصميم العام */
+        .container { display: none; padding: 20px; max-width: 900px; margin: 0 auto; opacity: 0; transition: 2s; }
+        .section-title { text-align: center; color: var(--gold); font-size: 2.5rem; margin: 50px 0; text-shadow: 0 0 10px rgba(237, 187, 0, 0.5); }
+
+        /* كرت الصورة الاحترافي */
+        .history-item { margin-bottom: 80px; position: relative; border-radius: 25px; overflow: hidden; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); }
+        .history-item img { width: 100%; height: auto; display: block; filter: contrast(1.1); }
+        
+        /* الكتابة الجميلة (تأثير الزجاج) */
+        .description-box {
+            padding: 30px; background: rgba(0, 0, 0, 0.7); backdrop-filter: blur(10px);
+            border-top: 2px solid var(--gold);
+        }
+        .description-box h3 { color: var(--gold); font-size: 1.6rem; margin: 0 0 15px 0; }
+        .description-box p { 
+            color: #e0e0e0; line-height: 1.8; font-size: 1.1rem; margin: 0;
+            letter-spacing: 0.5px; font-weight: 300;
+        }
+
+        footer { text-align: center; padding: 50px; color: #444; font-size: 0.8rem; }
+    </style>
+</head>
+<body>
+
+    <div id="intro">
+        <img src="sofyan.jpg" style="width:120px; height:120px; border-radius:50%; border:2px solid var(--gold); margin-bottom:20px;">
+        <button class="enter-btn" onclick="start()">استكشف تاريخ العظمة</button>
+    </div>
+
+    <div class="container" id="main">
+        <h1 class="section-title">متحف البلوغرانا</h1>
+
+        <div class="history-item">
+            <img src="barca1.jpg" alt="Leo Beginnings">
+            <div class="description-box">
+                <h3>البداية التي هزت العالم</h3>
+                <p>من لمساته الأولى، كان من الواضح أننا نشاهد سحراً لا يتكرر. هنا كان ليو يرسم أولى ملامح الأسطورة التي ستحكم كرة القدم لسنوات طويلة.</p>
+            </div>
+        </div>
+
+        <div class="history-item">
+            <img src="barca2.jpg" alt="Cruyff Smile">
+            <div class="description-box">
+                <h3>الأب الروحي: يوهان كرويف</h3>
+                <p>ابتسامة الثورة. كرويف لم يكن مجرد لاعب أو مدرب، بل كان الفيلسوف الذي منح برشلونة هويتها، وجعل العالم يعشق كرة القدم الجميلة.</p>
+            </div>
+        </div>
+
+        <div class="history-item">
+            <img src="barca3.jpg" alt="Champion Messi">
+            <div class="description-box">
+                <h3>ملك منصات التتويج</h3>
+                <p>ثلاثية تاريخية بصم عليها البرغوث. هيبة الكأس القارية تعانق عظمة اللاعب الأفضل، في ليلة لم تنم فيها برشلونة من الفرح.</p>
+            </div>
+        </div>
+
+        <div class="history-item">
+            <img src="barca4.jpg" alt="MSN Trio">
+            <div class="description-box">
+                <h3>الثلاثي المرعب: MSN</h3>
+                <p>ميسي، سواريز، ونيمار.. أعظم خط هجوم عرفه التاريخ. تفاهم فطري وأهداف خيالية جعلت دفاعات الخصوم ترتجف بمجرد رؤيتهم.</p>
+            </div>
+        </div>
+
+        <div class="history-item">
+            <img src="barca5.jpg" alt="6-2 Result">
+            <div class="description-box">
+                <h3>ليلة زلزال البيرنابيو</h3>
+                <p>2 مايو 2009.. اليوم الذي سجل فيه التاريخ نتيجة لم ولن تُنسى. سداسية في قلب مدريد كانت إعلاناً رسمياً عن سيادة البارصا المطلقة.</p>
+            </div>
+        </div>
+
+        <div class="history-item">
+            <img src="barca6.jpg" alt="Team Spirit">
+            <div class="description-box">
+                <h3>روح العائلة البلوغرانا</h3>
+                <p>القوة ليست في الأفراد فقط، بل في الاتحاد. هكذا يحتفل الأبطال، وهكذا تصنع الروح القتالية المجد المستمر لكيان برشلونة العظيم.</p>
+            </div>
+        </div>
+
+        <footer>صمم بكل حب بواسطة سفيان &copy; 2026</footer>
+    </div>
+
+    <script>
+        function start() {
+            document.getElementById('intro').style.transform = 'translateY(-100%)';
+            setTimeout(() => {
+                document.getElementById('intro').style.display = 'none';
+                let m = document.getElementById('main');
+                m.style.display = 'block';
+                setTimeout(() => { m.style.opacity = '1'; }, 100);
+            }, 800);
+        }
+    </script>
+</body>
+</html>
+
